@@ -1,9 +1,19 @@
 import { LoginForm } from "@/components/login-form";
+import { GraduationCap } from "lucide-react";
+import Link from "next/link";
 
 export default function Page() {
   return (
-    <div className="flex min-h-svh w-full items-center justify-center p-6 md:p-10">
-      <div className="w-full max-w-sm">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-slate-900 dark:via-blue-900 dark:to-indigo-900 flex items-center justify-center p-6">
+      <div className="w-full max-w-md">
+        <div className="text-center mb-8">
+          <Link href="/" className="inline-flex items-center space-x-2 text-blue-600 hover:text-blue-700">
+            <GraduationCap className="h-8 w-8" />
+            <span className="text-2xl font-bold">EduConnect</span>
+          </Link>
+          <h1 className="text-3xl font-bold text-gray-900 dark:text-white mt-4">Welcome Back</h1>
+          <p className="text-gray-600 dark:text-gray-300 mt-2">Sign in to your account</p>
+        </div>
         <LoginForm />
       </div>
     </div>
